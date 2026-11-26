@@ -1,0 +1,80 @@
+html, body{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    display: flex;
+    background-color: gray;
+}
+.contenedor_back{
+  width: 88%;
+  height: 90%;
+  background-color: red;
+  border: 3px solid pink;
+  z-index: 1;
+  border-radius: 4%;
+  position: absolute;
+  top: 20px;
+
+}
+.corazon {
+  --tam: 200px; /* cambia este valor para hacerlo más grande o pequeño */
+
+  position: relative;
+  z-index: 3;
+  width: var(--tam);
+  height: var(--tam);
+  background: hotpink;
+  transform: rotate(-45deg);
+  margin: calc(var(--tam) * 0.8);
+}
+
+.corazon::before,
+.corazon::after {
+  content: "";
+  position: absolute;
+  width: var(--tam);
+  height: var(--tam);
+  background: hotpink;
+  border-radius: 50%;
+}
+
+.corazon::before {
+  top: calc(var(--tam) / -2);
+  left: 0;
+}
+
+.corazon::after {
+  left: calc(var(--tam) / 2);
+  top: 0;
+}
+.boton1{
+  width: 6%;
+  height: 5%;
+  background-color: pink;
+  z-index: 3;
+  border-radius: 30%;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  text-decoration: none;
+  color: black;
+  position: absolute;
+  top: 90%;
+  right: 5%;
+}
+.text{
+  z-index: 3;
+}
+.contenedor_back2{
+  width: 70%;
+  height: 70%;
+  background-color: crimson;
+  border: 3px solid pink;
+  z-index: 1;
+  border-radius: 7%;
+  position: absolute;
+  top: 20px;
+  position: absolute;
+  top: 10%;
+  left: 18%;
+
+}
+

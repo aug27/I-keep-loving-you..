@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book</title>
+    <link rel="stylesheet" href="style-index.css">
+</head>
+<body>
+    <div class="contenedor_1">
+        <button class="btn-revelar">Revelar</button>
+        <p class="secreto oculto">Eres perfecta tal y como eres💗</p>
+    </div>
+    <div class="contenedor_2">
+        <button class="btn-revelar">Revelar</button>
+        <p class="secreto oculto">Eres hermosa💗</p>
+    </div>
+    <div class="contenedor_3">
+        <button class="btn-revelar">Revelar</button>
+        <p class="secreto oculto">Eres preciosa💗</p>
+    </div>
+    <div class="contenedor_4">
+        <button class="btn-revelar">Revelar</button>
+        <p class="secreto oculto">Eres inteligente💗</p>
+    </div>
+    <div class="contenedor_5">
+        <button class="btn-revelar">Revelar</button>
+        <p class="secreto oculto">Eres increible💗</p>
+    </div>
+    <div class="contenedor_6">
+        <button class="btn-revelar">Revelar</button>
+        <p class="secreto oculto">Eres maravillosa💗</p>
+    </div>
+    <div class="contenedor_7">
+        <button class="btn-revelar">Revelar</button>
+        <p class="secreto oculto">Eres especial💗</p>
+    </div>
+    <div class="contenedor_8">
+        <button class="btn-revelar">Revelar</button>
+        <p class="secreto oculto">Eres Bonita💗</p>
+    </div>
+    <div class="contenedor_1_2">
+        <button class="btn-revelar">Revelar</button>
+        <p class="secreto oculto">Eres divina💗</p>
+    </div>
+    <div class="contenedor_2_2">
+        <button class="btn-revelar">Revelar</button>
+        <p class="secreto oculto">Eres la mejor voleibolista💗</p>
+    </div>
+    <div class="contenedor_3_2">
+        <button class="btn-revelar">Revelar</button>
+        <p class="secreto oculto">Tu sonrisa es hermosa💗</p>
+    </div>
+    <div class="contenedor_4_2">
+        <button class="btn-revelar">Revelar</button>
+        <p class="secreto oculto">Tus ojos son encantadores💗</p>
+    </div>
+    <div class="contenedor_center">
+        <h1>Te sigo amando...</h1>
+        <p>A pesar de todo...</p>
+        <div class="boton_1_2">
+            <a href="next_one.html" class="boton1">SIGUIENTE</a>
+        </div>
+    </div>
+    <div class="contenedor_5_2">
+        <button class="btn-revelar">Revelar</button>
+        <p class="secreto oculto">Tu cabello es bonito💗</p>
+    </div>
+    <div class="contenedor_6_2">
+        <button class="btn-revelar">Revelar</button>
+        <p class="secreto oculto">Tu rostro es perfecto💗</p>
+    </div>
+    <div class="contenedor_7_2">
+        <button class="btn-revelar">Revelar</button>
+        <p class="secreto oculto">Me encanta como te ves💗</p>
+    </div>
+    <div class="contenedor_8_2">
+        <button class="btn-revelar">Revelar</button>
+        <p class="secreto oculto">Eres la mujer mas especial en mi vida💗</p>
+    </div>
+    <div class="contenedor_1_3">
+        <button class="btn-revelar">Revelar</button>
+        <p class="secreto oculto">Me das paz💗</p>
+    </div>
+    <div class="contenedor_2_3">
+        <button class="btn-revelar">Revelar</button>
+        <p class="secreto oculto">Haces mis dias mas bonitos💗</p>
+    </div>
+    <div class="contenedor_3_3">
+        <button class="btn-revelar">Revelar</button>
+        <p class="secreto oculto">Me encanta tu manera de pensar 💗</p>
+    </div>
+    <div class="contenedor_4_3">
+        <button class="btn-revelar">Revelar</button>
+        <p class="secreto oculto">Me inspiras a ser mejor..💗</p>
+    </div>
+    <div class="contenedor_5_3">
+        <button class="btn-revelar">Revelar</button>
+        <p class="secreto oculto">Eres el motivo para levantarme 💗</p>
+    </div>
+    <div class="contenedor_6_3">
+        <button class="btn-revelar">Revelar</button>
+        <p class="secreto oculto">Me haces reir mucho 💗</p>
+    </div>
+    <div class="contenedor_7_3">
+        <button class="btn-revelar">Revelar</button>
+        <p class="secreto oculto">Eres divertida 💗</p>
+    </div>
+    <div class="contenedor_8_3">
+        <button class="btn-revelar">Revelar</button>
+        <p class="secreto oculto">Tienes un corazon hermoso💗</p>
+    </div>
+<script>document.querySelectorAll(".btn-revelar").forEach((boton) => {
+    boton.addEventListener("click", () => {
+        const secreto = boton.parentElement.querySelector(".secreto");
+        secreto.classList.remove("oculto");
+        boton.style.display = "none"; // oculta el botón
+    }, { once: true });
+});
+</script>
+</body>
+</html>
